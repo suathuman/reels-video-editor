@@ -1,0 +1,8 @@
+{
+  "name": "caption-corrections",
+  "description": "Upstream brand-name and spelling fixes applied to auto-generated captions before burn-in.",
+  "corrections": {
+    "N8N": "n8n",
+    "N8n": "n8n"
+  }
+}

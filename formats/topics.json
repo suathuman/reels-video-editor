@@ -1,0 +1,9 @@
+{
+  "_doc": "Topic templates (2026-12-16). The planner picks ONE topic per video; it sets the colour look (remotion/src/motion/looks.ts) and which panel types lead. A creator who wants one fixed brand colour sets \"look\" in profiles/<name>.json.",
+  "tutorial": {"look": "terracotta", "when": "how to build or do something, tools, automation, software", "lead": "checklist or flow for the steps, prompt_bar for what is typed, brand_card for the tool; end on the finished result"},
+  "money": {"look": "emerald", "when": "prices, savings, income, costs, investing", "lead": "stat_counter for THE number, bar_chart or before_after for the comparison; one number per panel"},
+  "marketing": {"look": "cobalt", "when": "ads, sales, customers, social media growth", "lead": "versus (wrong / right), strike_card for the common mistake, percent_ring or stat_counter for proof"},
+  "product": {"look": "teal", "when": "a physical product, shop, e-commerce, service offer", "lead": "ui_screenshot with an own recording of the product or its use, before_after for the benefit, checklist for what is included"},
+  "story": {"look": "plum", "when": "personal experience, mindset, opinion, lesson learned", "lead": "text_mask for the turning point, before_after for the change, few words per panel; no terminal or prompt panels"},
+  "news": {"look": "indigo", "when": "something new or changed: release, study, rule, trend", "lead": "brand_card for who, text_mask or stat_counter for what is new, checklist for what it means for the viewer"}
+}

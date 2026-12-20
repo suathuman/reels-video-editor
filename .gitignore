@@ -1,0 +1,45 @@
+node_modules/
+projects/*/raw/
+outputs/*.mp4
+.DS_Store
+*.log
+
+# Third-party reference screenshots (style inspiration only, never vendored/committed)
+Bildschirmfoto*.png
+
+# Declined/unused reference material (real third-party content, never used as design source —
+# see CLAUDE.md's "Reference material policy")
+_reference-not-used/
+
+# --- Disk disiplini (2026-08-31) ---
+# .git 8.1 GB'a şişmişti: "dji videos/" ignore'da olmadığı için ham MOV'lar
+# `git add` ile objelere girmişti. Video ASLA git'e girmemeli.
+*.MOV
+*.mov
+*.mp4
+*.MP4
+dji videos/
+remotion/public/*/
+!remotion/public/fonts/
+!remotion/public/shared-mockups/
+projects/*/raw/
+projects/*/instagram-post*/*.png
+outputs/
+
+# stray clone of OpenCut rewrite (2026-12-14); real copies live on SSD vendor/
+/opencut/
+
+# Secrets, local envs, downloaded models, vendored third-party skills (install them, see README)
+.env
+.env.*
+!.env.example
+.venv/
+pipeline/models/
+.agents/
+.claude/skills/video-use/
+.claude/skills/video-processing-editing/
+
+# Python caches and local backups
+__pycache__/
+*.pyc
+*.bak-*

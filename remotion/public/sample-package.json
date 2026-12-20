@@ -1,0 +1,11 @@
+{
+  "hook_text": "Die meisten Leute bauen ihre Automatisierung falsch auf — und merken es nie.",
+  "hook_visual": "Statischer Blick in die Kamera, ernster Ton",
+  "full_script": "Die meisten Leute bauen ihre Automatisierung falsch auf — und merken es nie. Sie stapeln Tools übereinander, ohne die drei Ebenen zu verstehen, die wirklich zählen. Frontend, Backend, Analyse — jede Ebene hat eine andere Aufgabe. Wenn man das ignoriert, bricht das System beim ersten echten Test zusammen. Genau das habe ich letzte Woche gebaut, und das Ergebnis hat mich selbst überrascht. Wenn du wissen willst, wie die drei Ebenen bei mir aussehen, schreib's in die Kommentare.",
+  "shooting_notes": "Hook: ernst, direkt. Gövde: 3 katman anılırken text overlay (Frontend/Backend/Analyse). Proof cutaway: bitmiş dashboard ekran görüntüsü. Köprü: ton ciddileşir, yakın plan.",
+  "duration_target_sec": 32,
+  "keyword_emphasis": ["drei Ebenen", "zusammen"],
+  "proof_cutaways": [
+    { "duration_sec": 2, "caption": "Das Ergebnis" }
+  ]
+}

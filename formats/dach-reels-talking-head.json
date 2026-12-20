@@ -1,0 +1,28 @@
+{
+  "variant": "dach-reels-talking-head",
+  "fmt": { "aspect": "9:16", "resolution": "1080x1920", "fps": 30, "durationTargetSec": [25, 40] },
+  "engine": "remotion",
+  "structure": {
+    "hook": { "fractionEnd": null, "durationSec": 3, "cuts": 0 },
+    "body": { "fractionEnd": 0.70, "jumpCutIntervalSec": [4, 6], "proofCutaways": { "max": 2, "durationSec": [1.5, 2.5] } },
+    "bridge": { "fractionEnd": 0.90, "cuts": 1 },
+    "cta": { "fractionEnd": 1.0, "cuts": 0 }
+  },
+  "gfx": {
+    "style": "talking-head-hybrid",
+    "camera": "static-tripod",
+    "framing": ["medium-shot", "close-up"],
+    "background": "soft-focus-workspace",
+    "brandMark": "corner-watermark-open-close-only"
+  },
+  "cap": {
+    "language": "de",
+    "position": "burned-in",
+    "mode": "sentence-sync",
+    "keywordEmphasis": { "maxPerCaption": 1 },
+    "animation": { "type": "slide-fade", "durationMs": [150, 200] }
+  },
+  "cutRhythm": { "totalCutsTarget": [4, 6] },
+  "thumb": "always",
+  "reference": "docs/dach-video-kurgu-rehberi.md"
+}

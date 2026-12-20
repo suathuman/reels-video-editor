@@ -1,0 +1,5 @@
+{
+  "name": "captions-style",
+  "description": "Default caption typography/animation used by the embedded-captions skill unless a format overrides it.",
+  "status": "stub"
+}

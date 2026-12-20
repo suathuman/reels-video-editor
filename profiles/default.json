@@ -1,0 +1,50 @@
+{
+  "_doc": "Creator profile (2026-12-14). One file per creator; pass --profile <name> to make_reel.py / run_stage1.py. Everything creator-specific that used to be hard-coded belongs here.",
+  "name": "default",
+  "language": "de",
+  "report_language": "Turkish",
+  "handle": "@your.handle",
+  "vocabulary": {
+    "_doc": "ASR mishearings -> correct spelling. Keys are regexes matched over 1-3 consecutive words (case-sensitive unless (?i)).",
+    "corrections": {
+      "\\bCloud ?[Cc]ode\\b": "Claude Code",
+      "\\bClaud ?[Cc]ode\\b": "Claude Code",
+      "\\bKlod ?[Cc]ode\\b": "Claude Code"
+    }
+  },
+  "cta": {
+    "_doc": "default keyword style; the spoken CTA still wins",
+    "keyword_hint": "a deliverable word (BAUPLAN, VORLAGE), not a topic word"
+  },
+  "captions": {
+    "style": null
+  },
+  "preferences": [
+    "Rich, varied material (2026-12-17): working screens such as the Claude window that types what I say ('Bau mir ein System'), real websites and logos, own recordings, workflows, messages. Not mainly text cards.",
+    "A calm camera: no constant zooming in and out.",
+    "One huge word at the turning point (like ORGANISCH) is welcome.",
+    "Nothing may look AI-made or like a template; no generated 3D pictures (coins, funnels, gift boxes: 'very bad, I do not want things this artificial', 2026-12-17); no film or series clips.",
+    "The real Meta logo at the start was liked."
+  ],
+  "style": "auto",
+  "_doc_style": "auto = the planner picks one of formats/styles.json per video (natural, mixed, showcase); a name = always that one; classic = split screen from start to end",
+  "look": "auto",
+  "_doc_look": "auto = colour by topic (formats/topics.json); or one fixed look for the whole channel: terracotta, emerald, cobalt, teal, plum, indigo",
+  "music": false,
+  "sfx": false,
+  "_doc_sfx": "true = synthesised whoosh on panel switches + pop on emphasis zooms (quiet, max 1 per 2.5 s). plan.json 'sfx' overrides per video.",
+  "auto_images": {
+    "_doc": "OFF since 2026-12-17 (owner: generated pictures look artificial). Before: owner opt-in 2026-12-14: Higgsfield images for ui_screenshot panels with image_prompt (pipeline/gen_images.py). Cache on SSD = re-runs cost 0. Test jobs (_test-*) never spend unless VE_FORCE_GEN=1.",
+    "enabled": false,
+    "max_per_video": 3,
+    "max_credits_per_video": 10,
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "resolution": "1k",
+    "aspect_ratio": "3:2"
+  },
+  "logos": {
+    "_doc": "Owner decision 2026-12-14: real logos (CC0 Simple Icons, vendored on SSD) on brand_card for brands SPOKEN in the video. New jobs only.",
+    "enabled": true
+  }
+}

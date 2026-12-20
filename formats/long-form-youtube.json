@@ -1,0 +1,7 @@
+{
+  "variant": "long-form-youtube",
+  "fmt": { "aspect": "16:9", "resolution": "1920x1080" },
+  "gfx": { "style": "glass-plus-zoom" },
+  "cap": { "position": "none", "mode": "youtube-cc" },
+  "thumb": "always"
+}

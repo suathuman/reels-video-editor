@@ -1,0 +1,7 @@
+{
+  "variant": "short-tiktok-raw",
+  "fmt": { "aspect": "9:16", "resolution": "1080x1920" },
+  "gfx": { "style": "hook-card-to-raw" },
+  "cap": { "position": "under-face", "mode": "low" },
+  "thumb": "skip"
+}
